@@ -17,7 +17,7 @@
 
 ## 👋 Hey there!
 
-We're **De Woonplaats**, a non-profit housing provider in the east of the Netherlands. More than 30,000 people live in one of our homes, from the city of Enschede to the small towns of the rural Achterhoek region, near the German border.
+We're **De Woonplaats**, a non-profit housing provider in the east of the Netherlands. More than 30,000 people live in one of our homes, from the city of Enschede to the towns and villages of the Achterhoek region.
 
 Think of us as a landlord with a mission. We build, maintain and rent out affordable homes for people who can't easily find one on the open market, and our profits go straight back into homes and neighborhoods.
 
