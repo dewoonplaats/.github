@@ -44,10 +44,6 @@ Housing runs on a lot of processes. We make them faster, simpler and friendlier.
 - 💬 **Resident services:** easier ways to reach us and get things done
 - 🤖 **AI and automation:** small helpers that give colleagues more time for residents
 
-## 🧬 Breaking the mold is nothing new
-
-Years ago, De Woonplaats threw out the traditional waiting list and points system. Instead, we built **Woonvinder**, our own platform to give every home seeker a fair shot. Same spirit today, new tools.
-
 ## 🧭 How we work
 
 - 💪 **Courage.** The Dutch call it *lef*. We try new things, even when nobody else has yet.
